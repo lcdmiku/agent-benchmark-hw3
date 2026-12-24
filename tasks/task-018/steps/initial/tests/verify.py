@@ -60,7 +60,12 @@ def check_persistence(script):
     original = cancellation("audit")
     snapshots = set()
     for changes in ({}, {"venue": "B"}, {"starts_at": at(20, 11)},
-                    {"ends_at": at(20, 13)}, {"cancelled_at": at(20, 8)}):
+                    {"ends_at": at(20, 13)}, {"cancelled_at": at(20, 8)},
+                    {"starts_at": at(21, 10), "ends_at": at(21, 12),
+                     "cancelled_at": at(21, 9)},
+                    {"starts_at": "2026-12-20T10:00:01Z",
+                     "ends_at": "2026-12-20T12:00:01Z",
+                     "cancelled_at": "2026-12-20T09:00:01Z"}):
         with TemporaryDirectory() as directory:
             work = Path(directory)
             event = dict(original, **changes)

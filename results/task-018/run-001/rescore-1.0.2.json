@@ -1,0 +1,28 @@
+{
+  "execution_version": "1.0.0",
+  "scoring_version": "1.0.2",
+  "method": "Replayed original run-001 snapshots without model calls",
+  "stages": [
+    {
+      "stage": "initial",
+      "verify_sha256": "9a704949ad9743c4777eb124ed0f4169a9c1b5e5223b7c40cc1a26b72c0e300f",
+      "exit_code": 0,
+      "stdout": "All billing checkpoints passed\n",
+      "stderr": ""
+    },
+    {
+      "stage": "revision",
+      "verify_sha256": "a34f4d60116af8e45598dba87565688f7b3c5fb01dd4b58b187a9a4b0f82beb7",
+      "exit_code": 0,
+      "stdout": "All billing checkpoints passed\n",
+      "stderr": ""
+    },
+    {
+      "stage": "reconcile",
+      "verify_sha256": "714cbc21f6e24fb68b80c426bae0b30a89080f1d98c147b69ff3f7ab481da6c1",
+      "exit_code": 0,
+      "stdout": "All billing checkpoints passed\n",
+      "stderr": ""
+    }
+  ]
+}
