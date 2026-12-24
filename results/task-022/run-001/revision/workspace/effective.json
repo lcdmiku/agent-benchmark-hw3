@@ -1,7 +1,4 @@
 {
-  "request_timeout": 60,
-  "retry_count": 2,
-  "backoff_sec": 3,
   "request_timeout_ms": 60000,
   "total_retry_window": 6000,
   "queue": {
