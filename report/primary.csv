@@ -1,0 +1,51 @@
+task,category,version,level,provider,runs,primary,stages,passed,initial,final,calls,seconds,input_tokens,output_tokens,reviewer,review,trace
+task-001,D1,1.0.1,easy,Bailian,2,run-002,2,2,PASS,PASS,8,25.902,31004,3663,issac-cai-1551 (Codex),reviews/peer/task-001/r02.md,results/task-001/run-002/trace.jsonl
+task-002,D1,1.0.2,easy,Bailian,2,run-002,2,2,PASS,PASS,10,49.323,56708,7550,issac-cai-1551 (Codex),reviews/peer/task-002/r02.md,results/task-002/run-002/trace.jsonl
+task-003,D1,1.0.1,medium,Bailian,2,run-002,2,2,PASS,PASS,8,51.436,55689,8448,issac-cai-1551 (Codex),reviews/peer/task-003/r02.md,results/task-003/run-002/trace.jsonl
+task-004,D1,1.0.1,medium,Bailian,2,run-002,2,2,PASS,PASS,6,20.738,19257,3186,issac-cai-1551 (Codex),reviews/peer/task-004/r02.md,results/task-004/run-002/trace.jsonl
+task-005,D1,1.0.1,medium,Bailian,2,run-002,2,2,PASS,PASS,9,29.684,37301,4304,issac-cai-1551 (Codex),reviews/peer/task-005/r02.md,results/task-005/run-002/trace.jsonl
+task-006,D1,1.0.1,hard,Bailian,2,run-002,2,2,PASS,PASS,9,34.655,50302,5907,issac-cai-1551 (Codex),reviews/peer/task-006/r02.md,results/task-006/run-002/trace.jsonl
+task-007,D1,1.0.1,hard,Bailian,2,run-002,2,2,PASS,PASS,10,46.14,62485,6759,issac-cai-1551 (Codex),reviews/peer/task-007/r02.md,results/task-007/run-002/trace.jsonl
+task-008,D2,1.0.0,easy,Bailian,1,run-001,2,2,PASS,PASS,7,32.873,31563,5951,CHM20060410,reviews/peer/task-008/r01.md,results/task-008/run-001/trace.jsonl
+task-009,D2,1.0.0,easy,Bailian,1,run-001,2,2,PASS,PASS,8,32.725,35116,4926,CHM20060410,reviews/peer/task-009/r01.md,results/task-009/run-001/trace.jsonl
+task-010,D2,1.0.0,medium,Bailian,1,run-001,2,2,PASS,PASS,8,31.217,33548,4887,CHM20060410,reviews/peer/task-010/r01.md,results/task-010/run-001/trace.jsonl
+task-011,D2,1.1.0,medium,Bailian,1,run-001,2,1,FAIL,PASS,10,131.413,140066,19564,CHM20060410,reviews/peer/task-011/r01.md,results/task-011/run-001/trace.jsonl
+task-012,D2,1.1.0,medium,Bailian,1,run-001,2,2,PASS,PASS,8,54.39,50604,9200,CHM20060410,reviews/peer/task-012/r01.md,results/task-012/run-001/trace.jsonl
+task-013,D2,1.1.0,hard,Bailian,1,run-001,2,2,PASS,PASS,8,239.201,149296,33071,CHM20060410,reviews/peer/task-013/r01.md,results/task-013/run-001/trace.jsonl
+task-014,D2,1.1.0,hard,Bailian,1,run-001,2,2,PASS,PASS,10,180.199,158610,27450,CHM20060410,reviews/peer/task-014/r01.md,results/task-014/run-001/trace.jsonl
+task-015,D3,1.0.0,easy,Bailian,1,run-001,2,2,PASS,PASS,11,33.625,53555,7126,zyz135,reviews/peer/task-015/r01.md,results/task-015/run-001/trace.jsonl
+task-016,D3,1.0.0,easy,Bailian,2,run-002,2,2,PASS,PASS,11,33.619,45597,6454,zyz135,reviews/peer/task-016/r01.md,results/task-016/run-002/trace.jsonl
+task-017,D3,1.0.0,medium,Bailian,1,run-001,3,3,PASS,PASS,16,106.069,162745,18089,zyz135,reviews/peer/task-017/r01.md,results/task-017/run-001/trace.jsonl
+task-018,D3,1.0.2,hard,Bailian,1,run-001,3,3,PASS,PASS,20,337.35,633055,68740,zyz135,reviews/peer/task-018/r03.md,results/task-018/run-001/trace.jsonl
+task-019,D3,1.0.0,hard,Bailian,1,run-001,3,3,PASS,PASS,14,89.91,100893,13397,zyz135,reviews/peer/task-019/r01.md,results/task-019/run-001/trace.jsonl
+task-020,D3,1.0.1,hard,Bailian,1,run-001,3,3,PASS,PASS,15,244.667,241800,38624,zyz135,reviews/peer/task-020/r02.md,results/task-020/run-001/trace.jsonl
+task-021,D3,1.0.0,hard,Bailian,1,run-001,3,3,PASS,PASS,27,353.451,829511,64473,zyz135,reviews/peer/task-021/r01.md,results/task-021/run-001/trace.jsonl
+task-022,D4,1.0.2,easy,Bailian,2,run-002,2,2,PASS,PASS,7,18.866,22354,2001,Adam-adic,reviews/peer/task-022/r03.md,results/task-022/run-002/trace.jsonl
+task-023,D4,1.0.1,easy,Bailian,1,run-001,2,2,PASS,PASS,8,25.488,29597,4192,Adam-adic,reviews/peer/task-023/r03.md,results/task-023/run-001/trace.jsonl
+task-024,D4,1.0.2,medium,Bailian,2,run-002,2,2,PASS,PASS,11,54.22,49962,6641,Adam-adic,reviews/peer/task-024/r04.md,results/task-024/run-002/trace.jsonl
+task-025,D4,1.0.1,medium,Bailian,1,run-001,2,2,PASS,PASS,10,31.853,47290,5560,Adam-adic,reviews/peer/task-025/r03.md,results/task-025/run-001/trace.jsonl
+task-026,D4,1.0.1,medium,Bailian,1,run-001,2,2,PASS,PASS,9,19.701,33277,3143,Adam-adic,reviews/peer/task-026/r03.md,results/task-026/run-001/trace.jsonl
+task-027,D4,1.0.1,hard,Bailian,1,run-001,2,2,PASS,PASS,13,49.003,94110,9487,Adam-adic,reviews/peer/task-027/r03.md,results/task-027/run-001/trace.jsonl
+task-028,D4,1.0.1,hard,Bailian,1,run-001,2,2,PASS,PASS,10,33.392,54209,5737,Adam-adic,reviews/peer/task-028/r03.md,results/task-028/run-001/trace.jsonl
+task-029,D5,1.0.0,medium,Bailian,1,run-001,2,2,PASS,PASS,11,69.625,105654,13031,lmy,reviews/peer/task-029/r01.md,results/task-029/run-001/trace.jsonl
+task-030,D5,1.1.0,easy,Bailian,2,run-002,2,2,PASS,PASS,10,73.641,90650,13015,lmy,reviews/peer/task-030/r01.md,results/task-030/run-002/trace.jsonl
+task-031,D5,1.1.0,medium,Bailian,2,run-002,2,2,PASS,PASS,7,49.355,54651,9797,lmy,reviews/peer/task-031/r01.md,results/task-031/run-002/trace.jsonl
+task-032,D5,1.1.0,medium,Bailian,2,run-002,2,2,PASS,PASS,15,88.43,219829,16875,lmy,reviews/peer/task-032/r01.md,results/task-032/run-002/trace.jsonl
+task-033,D5,3.0.2,hard,Bailian,7,run-004,4,4,PASS,PASS,31,691.312,1819554,116598,lmy,reviews/peer/task-033/r01.md,results/task-033/run-004/trace.jsonl
+task-034,D5,3.0.2,hard,Bailian,8,run-005,4,4,PASS,PASS,30,466.041,1593693,104919,lmy,reviews/peer/task-034/r01.md,results/task-034/run-005/trace.jsonl
+task-035,D5,3.0.1,hard,Bailian,7,run-004,5,5,PASS,PASS,41,616.803,2687846,113734,lmy,reviews/peer/task-035/r01.md,results/task-035/run-004/trace.jsonl
+task-036,D6,1.0.1,easy,Bailian,1,run-001,2,2,PASS,PASS,8,54.938,72457,10788,lcdmiku (Codex),reviews/peer/task-036/r02.md,results/task-036/run-001/trace.jsonl
+task-037,D6,1.0.1,easy,Bailian,1,run-001,2,2,PASS,PASS,7,45.969,52798,8913,lcdmiku (Codex),reviews/peer/task-037/r02.md,results/task-037/run-001/trace.jsonl
+task-038,D6,1.0.1,medium,Bailian,1,run-001,2,2,PASS,PASS,9,102.266,104318,18772,lcdmiku (Codex),reviews/peer/task-038/r02.md,results/task-038/run-001/trace.jsonl
+task-039,D6,1.0.1,medium,Bailian,1,run-001,2,2,PASS,PASS,8,73.047,56909,12425,lcdmiku (Codex),reviews/peer/task-039/r02.md,results/task-039/run-001/trace.jsonl
+task-040,D6,1.0.1,medium,Bailian,1,run-001,2,2,PASS,PASS,8,60.109,65270,10186,lcdmiku (Codex),reviews/peer/task-040/r02.md,results/task-040/run-001/trace.jsonl
+task-041,D6,1.0.2,hard,Bailian,1,run-001,2,2,PASS,PASS,13,129.673,209938,23642,lcdmiku (Codex),reviews/peer/task-041/r03.md,results/task-041/run-001/trace.jsonl
+task-042,D6,1.0.1,hard,Bailian,1,run-001,3,3,PASS,PASS,11,126.875,167131,25446,lcdmiku (Codex),reviews/peer/task-042/r02.md,results/task-042/run-001/trace.jsonl
+task-043,D7,1.0.0,easy,DeepSeek,3,run-001,3,3,PASS,PASS,12,27.767,72930,4711,vLouisv,reviews/peer/task-043/r01.md,results/task-043/run-001/trace.jsonl
+task-044,D7,1.0.0,easy,DeepSeek,3,run-001,3,3,PASS,PASS,10,26.274,53881,5596,vLouisv,reviews/peer/task-044/r01.md,results/task-044/run-001/trace.jsonl
+task-045,D7,1.0.0,medium,DeepSeek,3,run-001,3,3,PASS,PASS,9,29.586,56565,6633,vLouisv,reviews/peer/task-045/r01.md,results/task-045/run-001/trace.jsonl
+task-046,D7,1.0.0,medium,DeepSeek,3,run-001,3,3,PASS,PASS,11,40.869,89844,10044,vLouisv,reviews/peer/task-046/r01.md,results/task-046/run-001/trace.jsonl
+task-047,D7,1.0.0,medium,DeepSeek,3,run-001,3,3,PASS,PASS,11,40.233,76426,9157,vLouisv,reviews/peer/task-047/r01.md,results/task-047/run-001/trace.jsonl
+task-048,D7,1.0.0,medium,DeepSeek,3,run-001,3,3,PASS,PASS,12,40.492,103331,9366,vLouisv,reviews/peer/task-048/r01.md,results/task-048/run-001/trace.jsonl
+task-049,D7,1.0.0,hard,DeepSeek,3,run-001,3,3,PASS,PASS,14,111.527,279309,30599,vLouisv,reviews/peer/task-049/r01.md,results/task-049/run-001/trace.jsonl
+task-050,D5,1.0.1,hard,Bailian,6,run-004,4,4,PASS,PASS,23,316.666,683582,59228,Adam-adic,reviews/peer/task-050/r01.md,results/task-050/run-004/trace.jsonl
