@@ -5,7 +5,7 @@
   "runner": "mini-docker",
   "status": "PASS",
   "reward": 1,
-  "primary": true,
+  "primary": false,
   "task_commit": "f473ada06edcddebcb5dca5c56d178d406561b01",
   "duration_sec": 32.495,
   "input_tokens": 32156,
