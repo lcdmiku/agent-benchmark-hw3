@@ -1,0 +1,65 @@
+task-020 hard 9/10
+initial reference OK
+initial valid OK
+initial wrong OK
+initial empty OK
+revision reference OK
+revision valid OK
+revision wrong OK
+revision empty OK
+optimize reference OK
+optimize valid OK
+optimize wrong OK
+optimize empty OK
+runs 1 {'PASS': 1} primary 1
+initial->final {'PASS->PASS': 1}
+hard PASS 1/1
+dd891c182662 {'PASS': 1} PASS 1/1 = 100.0%
+task-020
+run-001 initial PASS 0 0 no split: OK
+
+run-001 revision PASS 0 0 scope and preferred home: OK
+
+run-001 optimize PASS 0 0 input order breaks tie before unassigned: OK
+gre
+valid 0 0 input order breaks tie before unass
+valid tmpu17yen41 {"assignments": [{"id": "z", "warehouse": "A"}, {"id": "a", "warehouse": null}], "stock": {"A": {"s": 0}}}
+
+valid workspace {
+  "assignments": [
+    {
+      "id": "z",
+      "warehouse": "A"
+    },
+    {
+      "id": "a",
+      "warehouse": null
+    }
+  ],
+  "stock": {
+    "A": {
+      "s": 0
+    }
+  }
+}
+
+wrong 1 0 input order breaks tie before unassigned: expected {'assignments': [{'id': 'z', 'warehouse': 'A'}, {'id': 'a', 'warehouse': None}]
+wrong tmpu17yen41 {"assignments": [{"id": "z", "warehouse": null}, {"id": "a", "warehouse": "A"}], "stock": {"A": {"s": 0}}}
+
+wrong workspace {
+  "assignments": [
+    {
+      "id": "z",
+      "warehouse": "A"
+    },
+    {
+      "id": "a",
+      "warehouse": null
+    }
+  ],
+  "stock": {
+    "A": {
+      "s": 0
+    }
+  }
+}
