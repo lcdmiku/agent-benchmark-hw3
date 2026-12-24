@@ -1,4 +1,4 @@
-import ast, csv, hashlib, json
+import csv, hashlib, json, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 def unique(pairs):
@@ -16,40 +16,30 @@ def strict_equal(a, b):
         return len(a) == len(b) and all(strict_equal(x, y) for x, y in zip(a, b))
     return a == b
 
-def _root_name(node):
-    while isinstance(node, (ast.Subscript, ast.Attribute)):
-        node = node.value
-    return node.id if isinstance(node, ast.Name) else None
+def final_py_dict(path, var):
+    """在隔离子进程中实际执行 .py，返回最终生效的 VAR（键保留原始类型）。
 
-def py_literal_dict(src, var):
-    """解析 VAR 的字面量 dict 赋值并取最终值；拒绝任何清空或原地修改。"""
-    tree = ast.parse(src)
-    assignments = []
-    for node in ast.walk(tree):
-        if isinstance(node, ast.Assign):
-            for t in node.targets:
-                if isinstance(t, ast.Name) and t.id == var:
-                    assignments.append((node.lineno, node.value))
-                elif _root_name(t) == var:
-                    raise ValueError('mutating assignment to target')
-        elif isinstance(node, ast.AugAssign):
-            if isinstance(node.target, ast.Name) and node.target.id == var:
-                raise ValueError('augmented assignment to target')
-        elif isinstance(node, ast.Delete):
-            if any(_root_name(t) == var for t in node.targets):
-                raise ValueError('delete on target')
-        elif isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute):
-            f = node.func
-            if isinstance(f.value, ast.Name) and f.value.id == var and f.attr in (
-                    'clear', 'pop', 'popitem', 'update', 'setdefault', '__setitem__', '__delitem__'):
-                raise ValueError('mutating call on target')
-    if not assignments:
-        raise ValueError('assignment not found')
-    assignments.sort(key=lambda x: x[0])
-    val = ast.literal_eval(assignments[-1][1])
-    if not isinstance(val, dict):
-        raise ValueError('not a dict literal')
-    return val
+    不枚举源码写法：别名、clear()/update()/pop()/下标赋值等任何执行路径都
+    以运行后的真实变量值为准，从而核对「最终生效的映射及键类型」。
+    """
+    code = (
+        "import json, sys, io, contextlib\n"
+        "sys.path.insert(0, '.')\n"
+        "ns = {}\n"
+        "buf = io.StringIO()\n"
+        "with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):\n"
+        "    exec(compile(open(%r, encoding='utf-8-sig').read(), %r, 'exec'), ns)\n"
+        "m = ns.get(%r)\n"
+        "if not isinstance(m, dict): raise SystemExit(2)\n"
+        "print(json.dumps([[type(k).__name__, k, v] for k, v in m.items()], default=str))\n"
+    ) % (path.name, path.name, var)
+    with tempfile.TemporaryDirectory() as d:
+        shutil.copytree(Path.cwd(), d, dirs_exist_ok=True)
+        r = subprocess.run([sys.executable, '-I', '-c', code], cwd=d,
+                           capture_output=True, text=True, timeout=15)
+    if r.returncode != 0 or not r.stdout.strip():
+        raise ValueError('execution failed')
+    return json.loads(r.stdout.strip().splitlines()[-1])
 
 gold = json.loads(Path(__file__).with_name('expected.json').read_text('utf-8-sig'))
 checks = {}
@@ -65,11 +55,11 @@ for name, expected in gold.items():
         elif isinstance(expected, dict) and '__py_dict__' in expected:
             # Python 字面量字典：按内容验收，等价引号通过、错误映射拒绝
             spec = expected['__py_dict__']
-            got = py_literal_dict(p.read_text('utf-8-sig'), spec['var'])
-            # 错误码在 spec.json 中为整数：要求键类型同为 int（排除 bool/字符串键）
-            keys_int = all(type(k) is int for k in got)
+            pairs = final_py_dict(p, spec['var'])
+            # 错误码在 spec.json 中为整数：要求键类型严格为 int（排除 bool/字符串键）
+            keys_int = all(t == 'int' for t, _, _ in pairs)
             checks[name] = keys_int and strict_equal(
-                {str(k): v for k, v in got.items()}, spec['value'])
+                {str(k): v for _, k, v in pairs}, spec['value'])
         elif isinstance(expected, dict) and '__allow_empty_meta__' in expected:
             # 允许省略 meta 或 meta 为空对象，其余严格
             data = json.loads(p.read_text('utf-8-sig'), object_pairs_hook=unique)

@@ -30,7 +30,7 @@
   "provider": "Bailian",
   "network": false,
   "token_limit": "provider default",
-  "environment_digest": "sha256:33d4f91599c19294d31ea13117565d226c8f0e643c5db7e8cec94b27c9bcaa04",
+  "environment_digest": "sha256:125d846dce421a7367b584ac4916d188f3ec073667508ed05650c0b00af958e6",
   "repeats": 1,
   "budgets": {
     "initial": {
