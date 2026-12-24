@@ -1,11 +1,11 @@
 id,author,reviewer,category,version,status,review_commit,issue,revision,retest_run
-task-001,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
-task-002,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.2,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
-task-003,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
-task-004,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
-task-005,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
-task-006,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
-task-007,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,reviewing,5397793f80ab7b75831cccd547d9322deea47617,R01 P1 已提交修订和回归，待 R02,542f951,run-002
+task-001,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
+task-002,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.2,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
+task-003,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
+task-004,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
+task-005,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
+task-006,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
+task-007,241880114_崔恒铭,issac-cai-1551 (Codex),D1,1.0.1,approved,9d59c0aee3558b95029fe5146237c7a6a2f60dab,R02 已通过，前轮 P1 已关闭,542f951,run-002
 task-008,张祎卓,CHM20060410,D2,1.0.0,approved,e9c7303bca0b7ab69c699c8823c1c9cfa4da4826,P2-008-1,,
 task-009,张祎卓,CHM20060410,D2,1.0.0,approved,e9c7303bca0b7ab69c699c8823c1c9cfa4da4826,P2-009-1,,
 task-010,张祎卓,CHM20060410,D2,1.0.0,approved,e9c7303bca0b7ab69c699c8823c1c9cfa4da4826,P2-010-1,,
@@ -16,17 +16,17 @@ task-014,张祎卓,CHM20060410,D2,1.1.0,approved,e9c7303bca0b7ab69c699c8823c1c9c
 task-015,adam,zyz135,D3,1.0.0,approved,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,,,
 task-016,adam,zyz135,D3,1.0.0,approved,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,,,
 task-017,adam,zyz135,D3,1.0.0,approved,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,,,
-task-018,adam,zyz135,D3,1.0.1,reviewing,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,D3-018-01 / D3-018-02 已复评，待 R02,fcb37f669d46a0378b6b910daf33417c9014da02,run-001/rescore-1.0.1.json
+task-018,adam,zyz135,D3,1.0.2,approved,b3ad5bd86d5b6ef9b8e2f6ba2d29690192ce6e39,R03 已通过，前轮 P1 已关闭,aa17af87ec56c85a0e7a4caf4f894ff25f2f3b82,run-001/rescore-1.0.2.json
 task-019,adam,zyz135,D3,1.0.0,approved,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,,,
-task-020,adam,zyz135,D3,1.0.1,reviewing,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,D3-020-01 已复评，待 R02,fcb37f669d46a0378b6b910daf33417c9014da02,run-001/rescore-1.0.1.json
+task-020,adam,zyz135,D3,1.0.1,approved,4960da6d58df56886020bca00db98ae12972e85f,R02 已通过，前轮 P1 已关闭,fcb37f669d46a0378b6b910daf33417c9014da02,run-001/rescore-1.0.1.json
 task-021,adam,zyz135,D3,1.0.0,approved,f4bb7dda800107a08d426ebb2638d2d4302ec9fa,,,
-task-022,lmy,Adam-adic,D4,1.0.1,changes_requested,5b48e5dfeaae827555774872b8c187e5dc3ce573,D4-022-02 额外字段判分歧义，待补运行版本 f473ada 对应证据,5a44223,
-task-023,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,快照未列生成脚本，待补运行版本 f473ada 对应证据,5a44223,
-task-024,lmy,Adam-adic,D4,1.0.1,changes_requested,5b48e5dfeaae827555774872b8c187e5dc3ce573,D4-024-02 映射覆盖与键类型漏检，待补运行版本 f473ada 对应证据,5a44223,
-task-025,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,快照未列生成脚本，待补运行版本 f473ada 对应证据,5a44223,
-task-026,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,首轮反例已复测，待补运行版本 f473ada 对应证据,5a44223,
-task-027,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,首轮反例已复测，待补运行版本 f473ada 对应证据,5a44223,
-task-028,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,首轮反例已复测，待补运行版本 f473ada 对应证据,5a44223,
+task-022,lmy,Adam-adic,D4,1.0.2,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,已明确输出字段并重跑，待 R03,e22a4049f57dcfc3835f4dac8859bff50de8fa55,run-002
+task-023,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,f473ada 题目树与合入版一致，生成脚本摘要已补齐，待 R03 确认,e22a4049f57dcfc3835f4dac8859bff50de8fa55,
+task-024,lmy,Adam-adic,D4,1.0.2,reviewing,e94fc41aeb8fad2f322e1dfa6fed2c07adda2504,D4-024-03 送审 abde970 后已修复，5cbe85c 与 e22a404 同为 1.0.2，后者评分器复评通过，待 R04,e22a4049f57dcfc3835f4dac8859bff50de8fa55,run-002
+task-025,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,f473ada 题目树与合入版一致，生成脚本摘要已补齐，待 R03 确认,e22a4049f57dcfc3835f4dac8859bff50de8fa55,
+task-026,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,f473ada 题目树与合入版一致，待 R03 确认,5a44223,
+task-027,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,f473ada 题目树与合入版一致，待 R03 确认,5a44223,
+task-028,lmy,Adam-adic,D4,1.0.1,reviewing,5b48e5dfeaae827555774872b8c187e5dc3ce573,f473ada 题目树与合入版一致，待 R03 确认,5a44223,
 task-029,lcdmiku,lmy,D5,1.0.0,approved,e609da7f50e06218980a8d568d4f70d3248004f4,,,
 task-030,lcdmiku,lmy,D5,1.1.0,approved,e609da7f50e06218980a8d568d4f70d3248004f4,健康检查误判,v1.1.0，见 reviews/D5.md,run-002
 task-031,lcdmiku,lmy,D5,1.1.0,approved,e609da7f50e06218980a8d568d4f70d3248004f4,修订提示过细,v1.1.0，见 reviews/D5.md,run-002
