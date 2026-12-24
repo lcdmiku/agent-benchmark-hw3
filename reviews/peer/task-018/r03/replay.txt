@@ -1,0 +1,38 @@
+distinct cancellations produced identical state: {'starts_at': '2026-12-21T10:00:00Z', 'ends_at': '2026-12-21T12:00:00Z', 'cancelled_at': '2026-12-21T09:00:00Z'}
+distinct cancellations produced identical state: {'starts_at': '2026-12-21T10:00:00Z', 'ends_at': '2026-12-21T12:00:00Z', 'cancelled_at': '2026-12-21T09:00:00Z'}
+initial duration only 1
+revision duration only 1
+task-018 hard 8/10
+initial reference OK
+initial valid OK
+initial wrong OK
+initial empty OK
+revision reference OK
+revision valid OK
+revision wrong OK
+revision empty OK
+reconcile reference OK
+reconcile valid OK
+reconcile wrong OK
+reconcile empty OK
+runs 1 {'PASS': 1} primary 1
+initial->final {'PASS->PASS': 1}
+hard PASS 1/1
+dd891c182662 {'PASS': 1} PASS 1/1 = 100.0%
+task-018
+run-001 initial PASS 0 0 All billing checkpoints passed
+
+run-001 revision PASS 0 0 All billing checkpoints passed
+
+run-001 reconcile PASS 0 0 All billing checkpoints passed
+
+valid 0 0 All billing checkpoints passed
+wrong 1 0 expected {'entries': [{'event_id': 'cancel-z-main', 'booking_id': 'z-main', 'delta_cents': 3000}, {'event_id': 'cancel-a-edge', 'b
+boolean (1, 'delta_cents must be a number, not a boolean\n', '')
+zero 0 {"entries": [{"event_id": "e", "booking_id": "b", "delta_cents": false}], "balances": {"b": 0}}
+
+zero 1 {"entries": [{"event_id": "e", "booking_id": "b", "delta_cents": 0}], "balances": {"b": 0}}
+
+drop raw initial 1
+drop raw revision 1
+drop raw reconcile 1
